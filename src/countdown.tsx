@@ -111,4 +111,5 @@ export const countdowns: Record<string, Countdown<any>> = {
   "2025-Australian": new Countdown2025Australian(),
   "2024": new RegularCountdown(2024),
   "2025": new RegularCountdown(2025),
+  "2026": new RegularCountdown(2026),
 }

@@ -14,7 +14,7 @@ import { countdowns } from './countdown';
 export default function App() {
   const location = window.location;
 
-  const [countdownId, setCountdownId] = useState("2025-Australian");
+  const [countdownId, setCountdownId] = useState("2026");
   const homeUrl = location.origin + location.pathname;
 
   const [showAbout, setShowAbout] = useState(false);
